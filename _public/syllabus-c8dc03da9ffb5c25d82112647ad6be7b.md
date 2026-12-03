@@ -207,12 +207,17 @@ More information about testing policies and procedures can be found on the [TTC'
 
 STUDENTS WITH OSD APPROVED ACCOMMODATIONS: If you will be utilizing accommodations for your test, you will take it at the TTC’s `Pepper Canyon Hall` location. You must schedule your test at least three days in advance through the [RegisterBlast system](https://www2.registerblast.com/ucsd/Exam/List). RegisterBlast scheduling is to be done **ONLY by students with OSD-approved accommodations. Tests scheduled via RegisterBlast without accommodations will be cancelled.**
 
-**Make-up Test**
-You may take an optional make-up test in **Week 10**. The make-up test is cumulative and covers all material through Week 9. If your make-up test score is higher than the lower of your Test 1 or Test 2 scores, it will replace that lower score. Taking the make-up test is **optional**.
+**Make-up Test:**
+You may take an optional make-up test in **Week 10**.
+<!-- The make-up test is cumulative and covers all material through Week 9. If your make-up test score is higher than the lower of your Test 1 or Test 2 scores, it will replace that lower score.-->
 
-A lower score on the make-up test will not reduce your grade.
+You will have one 45 minute slot and may choose to retake Test 1, Test 2, or both. However, given the time limit, we strongly recommend focusing on **one of the two tests**. 
 
-**Example**: If you scored 60% on Test 1 and 90% on Test 2, and then earn 85% on the make-up test, your Test 1 score is replaced with 85%.
+Taking the make-up test is **optional**. If your make-up test score is higher than your original score on the corresponding test, it will replace your original score. A lower score on either make-up test will not reduce your grade.
+
+<!-- ~~**Example**: If you scored 60% on Test 1 and 90% on Test 2, and then earn 85% on the make-up test, your Test 1 score is replaced with 85%.~~ -->
+
+**Example**: If you scored 60% on Test 1 and 90% on Test 2, and choose to retake Test 1 and earn 85%, your Test 1 score will be replaced with 85%. Your Test 2 score will remain unchanged at 90%.
 
 :::{note} From TTC:
 Registration for make-up tests will open on the Friday before the start of the testing window. Once the registration window opens for the make-ups, if students have trouble finding a spot, they can email us at tritontesting@ucsd.edu.
